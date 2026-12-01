@@ -78,6 +78,29 @@ nav a:hover {
 
     background: linear-gradient(135deg, #a0d8ff, #cdb4ff);
 }
+#copyBtn {
+    display: block;
+    margin: 20px auto;
+
+    background-color: #7cb9e8;
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 12px 24px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+    background: linear-gradient(135deg, #cdb4ff, #a0d8ff);
+}
 .generator-page div {
     text-align: center;
 }
@@ -88,4 +111,6 @@ nav a:hover {
     background-color: #5aa7e0;
     transform: scale(1.05);
 }
-
+footer p {
+    text-align:center;
+}

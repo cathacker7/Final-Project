@@ -9,10 +9,32 @@
         <nav>
             <a href="index.html">Home</a> |
             <a href="promptgenerator.html">Prompt Generator</a> |
-            <a href="contact.html">Contact</a> |
         </nav>
         <hr>
         <br>
         <h1> The Diary</h1>
+        <p> Record your thoughts, memories, and ideas below.</p>
+        <textarea
+            id="entryInput"
+            placeholder="Start writing here..."
+            rows="10"
+            cols="60">
+        </textarea>
+
+        <br><br>
+
+        <button id="saveBtn">
+            Save Entry
+        </button>
+
+        <hr>
+
+        <h2> Previous Entries</h2>
+
+        <div id="entriesContainer">
+
+        </div>
+
+        <script src="thediary.js"></script>
     </body>
 </html>

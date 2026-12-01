@@ -1,33 +1,14 @@
 const words = [
-    "I didn't see it coming",
-    "They came over the hill",
-    "It was NOT all a dream",
-    "I could see them staring at me",
-    "I should never have looked at his phone",
-    "The frog was supposed to turn into a handsome prince--not whatever this was",
-    "I swore I would never tell anyone what really happened",
-    "I saw my old teacher in the supermarket today",
-    "FAMILY",
-    "LAKE",
-    "FLOWERS",
-    "PARTY",
-    "CONFLICT",
-    "DEADLINE",
-    "FIREWORKS",
-    "Revenge is best served...",
-    "She knew it was a bad idea, but...",
-    "He couldn't believe what he was seeing...",
-    "The previous night had been...",
-    "As she ran towards the...",
-    "Write a dialogue between a set of estranged twins",
-    "'What are you doing here'",
-    "'You're not who I thought you were.'",
-    "'You should never have invited me'",
-    "'I'm never doing that again'"
-
-
-
-
+    "Write about your favorite memory.",
+    "Describe your perfect day.",
+    "Write about a place you would like to visit.",
+    "What is something that inspired you?",
+    "Describe a challenge you have overcome.",
+    "Write about a person who has influenced your life.",
+    "If you could have any superpower, what would it be?",
+    "Write about your happiest moment.",
+    "What ae three goals you hope to achieve?",
+    "Imagine waking up inn a completely different world."
 ];
 
 const button = document.getElementById("generateBtn");
@@ -43,5 +24,5 @@ button.addEventListener("click", function() {
 const copyBtn = document.querySelector("#copyBtn");
 
 copyBtn.addEventListener("click", () => {
-    navigator.clipboard.writeText(promptText.-textContent)
+    navigator.clipboard.writeText(display.textContent);
 })
