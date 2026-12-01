@@ -114,3 +114,38 @@ nav a:hover {
 footer p {
     text-align:center;
 }
+.entrycard:hover {
+    transform: translateY(-3px);
+}
+.entry-card {
+    background-color: rgba(255, 255, 255, 0.3);
+
+    width: 70%;
+    margin: 20px auto;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+#entryInput {
+    width: 70%;
+    height: 250px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    border: none;
+
+    font-size: 18px;
+
+    resize: verticle;
+}
+#saveBtn {
+    display: block;
+    margin: 20px auto;
+}
