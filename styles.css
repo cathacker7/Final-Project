@@ -27,6 +27,9 @@ nav {
     justify-content:center;
     gap:30px;
     padding:20px;
+    background: linear-gradient(to right, #8f7ad6, #b493df);
+    padding: 25px;
+    text-align: center;
 }
 nav a {
     text-decoration: none;
@@ -42,9 +45,47 @@ nav a:hover {
     padding:20px;
     width:300px;
     box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition: transform 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
 }
 .cards {
     display: flex;
     justify-content: center;
     gap: 30px;
 }
+#generateBtn {
+    display: block;
+    margin: 20px auto;
+
+    background-color: #7cb9e8;
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 12px 24px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+    background: linear-gradient(135deg, #a0d8ff, #cdb4ff);
+}
+.generator-page div {
+    text-align: center;
+}
+.generator-page h3 {
+    text-align: center;
+}
+#generateBtn:hover {
+    background-color: #5aa7e0;
+    transform: scale(1.05);
+}
+

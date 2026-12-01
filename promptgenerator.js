@@ -23,7 +23,7 @@ const words = [
     "'What are you doing here'",
     "'You're not who I thought you were.'",
     "'You should never have invited me'",
-    "'I'm never doing that again"
+    "'I'm never doing that again'"
 
 
 
@@ -39,3 +39,9 @@ button.addEventListener("click", function() {
 
     display.textContent = randomWord;
 });
+
+const copyBtn = document.querySelector("#copyBtn");
+
+copyBtn.addEventListener("click", () => {
+    navigator.clipboard.writeText(promptText.-textContent)
+})
