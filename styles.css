@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at top,
+        #25315f 0%,
+        #151c36 40%,
+        #070b14 100%);
+}
+
+.sky {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.moon {
+    position: absolute;
+    top: 60px;
+    right: 100px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #f8f5e4;
+    box-shadow:
+        0 0 30px #f8f5e4,
+        0 0 60px #f8f5e4;
+}
+
+.title {
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    z-index: 10;
+    color: white;
+    text-align: center;
+    text-shadow:
+        0 0 10px rgba(255,255,255,.6),
+        0 0 20px rgba(255,255,255,.4);
+}
+
+.star {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite;
+}
+.star1 {
+    top: 10%;
+    left: 20%;
+    animation-duration: 3s;
+}
+.star2 {
+    top: 22%;
+    left: 70%;
+    animation-duration: 2s;
+}
+.star3 {
+    top: 15%;
+    left: 50%;
+    animation-duration: 3s;
+}
+.star4 {
+    top: 30%;
+    left: 10%;
+    animation-duration: 4s;
+}
+.star5 {
+    top: 35%;
+    left: 80%;
+    animation-duration: 3s;
+}
+.star6 {
+    top: 25%;
+    left: 35%;
+    animation-duration: 2s;
+}
+.star7 {
+    top: 12%;
+    left: 88%;
+    animation-duration: 4s;
+}
+.star8 {
+    top: 40%;
+    left: 60%;
+    animation-duration: 3s;
+}
+
+@keyframes twinkle {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.2;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.shooting-star {
+    position: absolute;
+    top: 100px;
+    right: -200px;
+    width: 150px;
+    height: 3px;
+    background: linear-gradient(
+        to right,
+        white,
+        transparent
+    );
+    transform: rotate(-25deg);
+    animation: shootingStar 10s linear infinite;
+    box-shadow:
+        0 0 10px white,
+        0 0 20px white,
+        0 0 40px white;
+}
+@keyframes shootingStar {
+    0% {
+        right: -200px;
+        top: 100px;
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    30% {
+        right: 120%;
+        top: 300px;
+        opacity: 1;
+    }
+    40% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.8);
+    box-shadow:
+        0 0 10px white,
+        0 0 20px white;
+    animation: float 12s ease-in-out infinite;
+}
+.p1 {
+    top: 18%;
+    left: 15%;
+    animation-delay: 0s;
+}
+.p2 {
+    top: 32%;
+    left: 75%;
+    animation-delay: 2s;
+}
+.p3 {
+    top: 50%;
+    left: 25%;
+    animation-delay: 4s;
+}
+.p4 {
+    top: 65%;
+    left: 60%;
+    animation-delay: 1s;
+}
+.p5 {
+    top: 20%;
+    left: 85%;
+    animation-delay: 5s;
+}
+.p6 {
+    top: 72%;
+    left: 40%;
+    animation-delay: 3s;
+}
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+        opacity: .4;
+    }
+    50% {
+        transform: translateY(-20px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0px);
+        opacity: .4;
+    }
+}
+
