@@ -202,3 +202,58 @@ body {
     }
 }
 
+.mood-selector {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.mood-selector button {
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 15px 24px;
+    border-radius: 40px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: .4s ease;
+}
+.mood-selector button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(255,255,255,.3);
+}
+
+body.thoughtful {
+    background:
+    radial-gradient(
+        circle at top,
+        #25315f 0%,
+        #151c36 40%,
+        #070b14 100%
+    );
+    transition: 2s ease;
+}
+body.thoughtful .moon {
+    background: #f8f5e4;
+    box-shadow:
+        0 0 30px #f8f5e4,
+        0 0 60px #f8f5e4,
+        0 0 100px rgba(248,245,228,.3);
+}
+body.thoughtful .title {
+    text-shadow:
+        0 0 10px rgba(255,255,255,.6),
+        0 0 20px rgba(255,255,255,.4);
+}
+.mood-message {
+    text-align: center;
+    color: rgba(255,255,255,.75);
+    margin-top: 15px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
