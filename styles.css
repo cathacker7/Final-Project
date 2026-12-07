@@ -220,7 +220,7 @@ body {
     border-radius: 40px;
     cursor: pointer;
     backdrop-filter: blur(8px);
-    transition: .4s ease;
+    transition: 1s ease;
 }
 .mood-selector button:hover {
     transform: translateY(-5px);
@@ -235,7 +235,6 @@ body.thoughtful {
         #151c36 40%,
         #070b14 100%
     );
-    transition: 2s ease;
 }
 body.thoughtful .moon {
     background: #f8f5e4;
@@ -249,6 +248,12 @@ body.thoughtful .title {
         0 0 10px rgba(255,255,255,.6),
         0 0 20px rgba(255,255,255,.4);
 }
+body.thoughtful .particle {
+    background: #d8d4ff;
+    box-shadow:
+    0 0 15px #d8d4ff,
+    0 0 30px #b7afff;
+}
 .mood-message {
     text-align: center;
     color: rgba(255,255,255,.75);
@@ -257,3 +262,251 @@ body.thoughtful .title {
     letter-spacing: 1px;
 }
 
+body.inspired {
+    background:
+    radial-gradient(
+        circle at top,
+        #7a5b1f 0%,
+        #3b2500 50%,
+        #120a00 100%
+    );
+}
+body.inspired .moon {
+    background: #fff5c4;
+    box-shadow:
+        0 0 40px #fff5c4,
+        0 0 80px gold;
+}
+body.inspired .title {
+    color: #fff5d5;
+    text-shadow:
+     0 0 20px gold,
+     0 0 50px gold;
+}
+body.inspired .particle {
+    background: #ffd700;
+    box-shadow:
+        0 0 15px gold,
+        0 0 35px gold;
+}
+body.reflective {
+    background:
+    radial-gradient(
+        circle at top,
+        #3f4d6b 0%,
+        #20283d 40%,
+        #0b1120 100%
+    );
+}
+body.reflective .moon {
+    background: #d8e0f0;
+
+    box-shadow:
+        0 0 20px #d8e0f0,
+        0 0 40px #d8e0f0;
+}
+body.reflective .title {
+    color: #dbe8ff;
+
+    text-shadow:
+        0 0 10px rgba(219,232,255,.5),
+        0 0 25px rgba(219,232,255,.3);
+}
+body.reflective .particle {
+    background: #c7d4f5;
+
+    box-shadow:
+        0 0 10px #c7d4f5,
+        0 0 25px #c7d4f5;
+}
+body.motivated {
+    background:
+    radial-gradient(
+        circle at top,
+        #ff8c42 0%,
+        #8b2500 45%,
+        #250500 100%
+    );
+}
+body.motivated .moon {
+    background: #ffd27d;
+
+    box-shadow:
+        0 0 40px #ffd27d,
+        0 0 90px orange,
+        0 0 150px orange;
+}
+body.motivated .title {
+    color: #fff5d5;
+
+    text-shadow:
+        0 0 20px orange,
+        0 0 50px orange,
+        0 0 90px #ff8c42;
+}
+body.motivated .particle {
+    background: #ffb347;
+
+    box-shadow:
+        0 0 15px orange,
+        0 0 35px orange;
+}
+body.motivated .shooting-star {
+    animation-duration: 6s;
+}
+body.peaceful {
+    background:
+    radial-gradient(
+        circle at top,
+        #8b72b4 0%,
+        #5d4c82 40%,
+        #24173c 100%
+    );
+}
+body.peaceful .moon {
+    background: #ffe6ff;
+
+    box-shadow:
+        0 0 30px #ffe6ff,
+        0 0 70px #d9b8ff,
+        0 0 120px rgba(217,184,255,.5);
+}
+body.peaceful .title {
+    color: #fff0ff;
+    text-shadow:
+        0 0 15px #d9b8ff,
+        0 0 35px #d9b8ff;
+}
+.navigation {
+    opacity: 0;
+
+    transition: 1s ease;
+}
+body.show-nav .navigation {
+opacity: 1;
+}
+.nav-star {
+    position: absolute;
+
+    color: white;
+
+    font-size: 3rem;
+
+    cursor: pointer;
+
+    text-shadow:
+        0 0 10px white,
+        0 0 30px white;
+
+    animation: breathe 4s infinite ease-in-out;
+}
+.journal-star {
+    top: 45%;
+    left: 18%;
+}
+.prompt-star {
+    top: 58%;
+    left: 50%;
+}
+.focus-star {
+    top: 40%;
+    right: 18%;
+}
+@keyframes breathe {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+.nav-star:hover {
+    transform: scale(1.5);
+
+    text-shadow:
+        0 0 20px white,
+        0 0 40px white,
+        0 0 80px white;
+}
+.label {
+    position: absolute;
+
+    top: -40px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: white;
+
+    opacity: 0;
+
+    font-size: 1rem;
+
+    transition: .4s ease;
+
+    white-space: nowrap;
+}
+.nav-star:hover .label {
+    opacity: 1;
+}
+.nav-star::after {
+    content: "";
+
+    position: absolute;
+
+    width: 2px;
+    height: 40px;
+
+    background: rgba(255,255,255,.2);
+
+    top: 100%;
+    left: 50%;
+}
+@keyframes drift {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+.nav-star {
+    animation: drift 5s ease-in-out infinite;
+}
+#resetMood {
+    display: none;
+}
+#introBox {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 700x;
+    min-height: 350px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,.05);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 25px;
+}
