@@ -1,8 +1,3 @@
-moodSelector.style.display = "none";
-resetMood.style = "none";
-
-resetMood.style.display = "none";
-
 const reflectiveBtn =
 document.getElementById("reflectiveBtn");
 
@@ -34,17 +29,16 @@ document.querySelector(".mood-selector");
 const resetMood =
 document.getElementById("resetMood");
 
-
+moodSelector.style.display = "none";
+resetMood.style.display = "none";
+document.body.classList.remove("show-nav");
 
 thoughtfulBtn.addEventListener("click", () => {
     document.body.className = "thoughtful";
     document.body.classList.add("show-nav");
    moodSelector.style.display = "none";
-   resetMood.style.display = "none";
-
-moodMessage.style.display = "none";
-
-resetMood.style.display = "block";
+   resetMood.style.display = "block";
+    moodMessage.style.display = "block";
 
 });
 
@@ -52,11 +46,9 @@ inspiredBtn.addEventListener("click", () => {
     document.body.className = "inspired";
     document.body.classList.add("show-nav");
     moodSelector.style.display = "none";
-    resetMood.style.display = "none";
+    resetMood.style.display = "block";
 
-moodMessage.style.display = "none";
-
-resetMood.style.display = "block";
+moodMessage.style.display = "block";
 
 });
 
@@ -65,13 +57,9 @@ reflectiveBtn.addEventListener("click", () => {
     document.body.className = "reflective";
     document.body.classList.add("show-nav");
     moodSelector.style.display = "none";
-    resetMood.style.display = "none";
+    resetMood.style.display = "block";
 
-moodMessage.style.display = "none";
-
-resetMood.style.display = "block";
-    moodMessage.textContent =
-        "Take a breath. Some thoughts deserve a little more space.";
+moodMessage.style.display = "block";
 
 });
 
@@ -80,14 +68,9 @@ motivateBtn.addEventListener("click", () => {
     document.body.className = "motivated";
     document.body.classList.add("show-nav");
     moodSelector.style.display = "none";
-    resetMood.style.display = "none";
+    resetMood.style.display = "block";
 
-moodMessage.style.display = "none";
-
-resetMood.style.display = "block";
-    moodMessage.textContent =
-        "Your next idea could be your best one yet.";
-
+moodMessage.style.display = "block";
 });
 
 peacefulBtn.addEventListener("click", () => {
@@ -95,26 +78,19 @@ peacefulBtn.addEventListener("click", () => {
     document.body.className = "peaceful";
     document.body.classList.add("show-nav");
     moodSelector.style.display = "none";
-    resetMood.style.display = "none";
+    resetMood.style.display = "block";
 
-moodMessage.style.display = "none";
-
-resetMood.style.display = "block";
-
-    moodMessage.textContent =
-        "There is beauty in slowing down.";
-
+moodMessage.style.display = "block";
 });
 
 nextBtn.addEventListener("click", () => {
 
     introBox.style.display = "none";
-moodSelector.style.display = "flex";
+    moodSelector.style.display = "flex";
     
 
 });
 
-document.body.classList.add("show-nav");
 resetMood.addEventListener("click", () => {
 
 });

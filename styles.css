@@ -506,7 +506,40 @@ opacity: 1;
 
     background: rgba(255,255,255,.05);
 
-    backdrop-filter: blur(8px);
-
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,.1);
+    box-shadow:
+        0 0 40px rgba(255,255,255,.05);
     border-radius: 25px;
+}
+#introBox h2 {
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow:
+        0 0 15px rgba(255,255,255,.4);
+}
+#introBox p {
+    color: rgba(255,255,255,.8);
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+#nextBtn {
+    background: rgba(255,255,255,.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,.2);
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: .4s ease;
+    box-shadow:
+        0 0 15px rgba(255,255,255,.1);
+}
+#nextBtn:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 20px rgba(255,255,255,.3),
+        0 0 40px rgba(255,255,255,.2);
 }
