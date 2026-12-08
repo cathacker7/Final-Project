@@ -3,7 +3,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     height: 100vh;
     overflow: hidden;
@@ -13,13 +12,11 @@ body {
         #151c36 40%,
         #070b14 100%);
 }
-
 .sky {
     position: relative;
     width: 100%;
     height: 100%;
 }
-
 .moon {
     position: absolute;
     top: 60px;
@@ -32,7 +29,6 @@ body {
         0 0 30px #f8f5e4,
         0 0 60px #f8f5e4;
 }
-
 .title {
     position: absolute;
     top: 40px;
@@ -44,7 +40,17 @@ body {
         0 0 10px rgba(255,255,255,.6),
         0 0 20px rgba(255,255,255,.4);
 }
-
+h1 {
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    z-index: 10;
+    color: white;
+    text-align: center;
+    text-shadow:
+        0 0 10px rgba(255,255,255,.6),
+        0 0 20px rgba(255,255,255,.4);
+}
 .star {
     position: absolute;
     width: 4px;
@@ -93,7 +99,6 @@ body {
     left: 60%;
     animation-duration: 3s;
 }
-
 @keyframes twinkle {
     0% {
         opacity: 1;
@@ -105,7 +110,6 @@ body {
         opacity: 1;
     }
 }
-
 .shooting-star {
     position: absolute;
     top: 100px;
@@ -145,7 +149,6 @@ body {
         opacity: 0;
     }
 }
-
 .particle {
     position: absolute;
     width: 6px;
@@ -488,6 +491,7 @@ opacity: 1;
 }
 #resetMood {
     display: none;
+    color: white;
 }
 #introBox {
     position: absolute;
