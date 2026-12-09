@@ -528,9 +528,7 @@ opacity: 1;
     font-size: 1.2rem;
     margin-bottom: 30px;
 }
-#nextBtn,
-#generatePrompt,
-#copyPrompt {
+#nextBtn {
     background: rgba(255,255,255,.08);
     color: white;
     border: 1px solid rgba(255,255,255,.2);
@@ -653,7 +651,7 @@ opacity: 1;
 }
 .side-prompts {
     position: absolute;
-    top: 50px;
+    top: 75px;
     right: 50px;
 }
 .side-prompts .label {
@@ -677,4 +675,9 @@ opacity: 1;
 }
 .nav-star:hover .label {
     opacity: 1;
+}
+.side-middle {
+    position: absolute;
+    top: 50px;
+    right: 50px;
 }
