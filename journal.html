@@ -9,5 +9,37 @@
     </head>
     <body>
         <h1>Journal</h1>
+
+        <div class="side-nav">
+            <a href="index.html" class="nav-star side-home">
+                ✦
+                <span class="label">Home</span>
+            </a>
+            <a href="prompts.html" class="nav-star side-prompts">
+                ✦
+                <span class="label">Prompts</span>
+            </a>
+            <a href="#" class="nav-star side-focus">
+                ✦
+                <span class="label">Focus</span>
+            </a>
+        </div>
+
+        <textarea id="promptText"
+        placeholder="Journal prompt (optional)"></textarea>
+        <div class="prompt-buttons">
+            <button id="saveEntryBtn" type="button">Save Entry</button>
+            <button id="viewEntriesBtn" type="button">Saved Entries</button>
+        </div>
+        <textarea id="journalText" placeholder="Write your journal entry..."></textarea>
+
+        <div id="entriesModal" class="modal" hidden>
+            <div class="modal-content">
+                <button id="closeEntriesBtn" type="button" aria-label="Close">x</button>
+                    <h2>Saved Entries</h2>
+                    <div id="entriesList"></div>
+            </div>
+        </div>
+    <script src="journal.js"></script>
     </body>
 </html>
