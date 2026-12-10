@@ -204,7 +204,6 @@ h1 {
         opacity: .4;
     }
 }
-
 .mood-selector {
     position: absolute;
     bottom: 80px;
@@ -229,7 +228,6 @@ h1 {
     transform: translateY(-5px);
     box-shadow: 0 0 25px rgba(255,255,255,.3);
 }
-
 body.thoughtful {
     background:
     radial-gradient(
@@ -264,7 +262,6 @@ body.thoughtful .particle {
     font-size: 1rem;
     letter-spacing: 1px;
 }
-
 body.inspired {
     background:
     radial-gradient(
@@ -303,21 +300,18 @@ body.reflective {
 }
 body.reflective .moon {
     background: #d8e0f0;
-
     box-shadow:
         0 0 20px #d8e0f0,
         0 0 40px #d8e0f0;
 }
 body.reflective .title {
     color: #dbe8ff;
-
     text-shadow:
         0 0 10px rgba(219,232,255,.5),
         0 0 25px rgba(219,232,255,.3);
 }
 body.reflective .particle {
     background: #c7d4f5;
-
     box-shadow:
         0 0 10px #c7d4f5,
         0 0 25px #c7d4f5;
@@ -333,7 +327,6 @@ body.motivated {
 }
 body.motivated .moon {
     background: #ffd27d;
-
     box-shadow:
         0 0 40px #ffd27d,
         0 0 90px orange,
@@ -341,7 +334,6 @@ body.motivated .moon {
 }
 body.motivated .title {
     color: #fff5d5;
-
     text-shadow:
         0 0 20px orange,
         0 0 50px orange,
@@ -349,7 +341,6 @@ body.motivated .title {
 }
 body.motivated .particle {
     background: #ffb347;
-
     box-shadow:
         0 0 15px orange,
         0 0 35px orange;
@@ -368,7 +359,6 @@ body.peaceful {
 }
 body.peaceful .moon {
     background: #ffe6ff;
-
     box-shadow:
         0 0 30px #ffe6ff,
         0 0 70px #d9b8ff,
@@ -382,7 +372,6 @@ body.peaceful .title {
 }
 .navigation {
     opacity: 0;
-
     transition: 1s ease;
 }
 body.show-nav .navigation {
@@ -390,17 +379,12 @@ opacity: 1;
 }
 .nav-star {
     position: absolute;
-
     color: white;
-
     font-size: 3rem;
-
     cursor: pointer;
-
     text-shadow:
         0 0 10px white,
         0 0 30px white;
-
     animation: breathe 4s infinite ease-in-out;
 }
 .journal-star {
@@ -416,23 +400,18 @@ opacity: 1;
     right: 18%;
 }
 @keyframes breathe {
-
     0% {
         transform: scale(1);
     }
-
     50% {
         transform: scale(1.15);
     }
-
     100% {
         transform: scale(1);
     }
-
 }
 .nav-star:hover {
     transform: scale(1.5);
-
     text-shadow:
         0 0 20px white,
         0 0 40px white,
@@ -440,20 +419,13 @@ opacity: 1;
 }
 .label {
     position: absolute;
-
     top: -40px;
     left: 50%;
-
     transform: translateX(-50%);
-
     color: white;
-
     opacity: 0;
-
     font-size: 1rem;
-
     transition: .4s ease;
-
     white-space: nowrap;
 }
 .nav-star:hover .label {
@@ -461,27 +433,20 @@ opacity: 1;
 }
 .nav-star::after {
     content: "";
-
     position: absolute;
-
     width: 2px;
     height: 40px;
-
     background: rgba(255,255,255,.2);
-
     top: 100%;
     left: 50%;
 }
 @keyframes drift {
-
     0% {
         transform: translateY(0px);
     }
-
     50% {
         transform: translateY(-15px);
     }
-
     100% {
         transform: translateY(0px);
     }
@@ -495,21 +460,14 @@ opacity: 1;
 }
 #introBox {
     position: absolute;
-
     top: 50%;
     left: 50%;
-
     transform: translate(-50%, -50%);
-
     width: 700x;
     min-height: 350px;
-
     padding: 50px;
-
     text-align: center;
-
     background: rgba(255,255,255,.05);
-
     backdrop-filter: blur(15px);
     border: 1px solid rgba(255,255,255,.1);
     box-shadow:
@@ -603,6 +561,7 @@ opacity: 1;
     background: rgba(0,0,0,0.6);
 }
 .modal-content {
+    position: relative;
     background: #1b2338;
     color: white;
     width: 90vw;
@@ -614,7 +573,6 @@ opacity: 1;
     border: 1px solid rgba(255,255,255,.1);
     box-shadow:
     0 0 30px rgba(0,0,0,.4)
-
 }
 .modal {
     position: fixed;
@@ -715,52 +673,82 @@ opacity: 1;
 }
 .bottom-nav {
     position: fixed;
-
     bottom: 80px;
-
     left: 50%;
-
     transform: translateX(-50%);
-
     display: flex;
-
     gap: 250px;
 }
 .bottom-star {
     position: relative;
-
     text-decoration: none;
-
     color: white;
-
     font-size: 2.5rem;
-
     text-shadow:
         0 0 10px white,
         0 0 25px white;
-
     transition: .3s ease;
 }
 .bottom-star:hover {
     transform: scale(1.3);
-
     text-shadow:
         0 0 20px white,
         0 0 50px white;
 }
 .bottom-star .label {
     position: absolute;
-
     bottom: 20px;
-
     left: 10px;
-
     opacity: 0;
-
     transition: .3s ease;
-
     white-space: nowrap;
 }
 .bottom-star:hover .label {
     opacity: 1;
+}
+.edit-btn,
+.delete-btn {
+    background: rgba(255,255,255,.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,.2);
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: .3s ease;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+.edit-btn:hover {
+    background: rgba(120,170,255,.25);
+    box-shadow:
+        0 0 15px rgba(120,170,255,.4);
+    transform: translateY(-2px);
+}
+.delete-btn:hover {
+    background: rgba(255,100,100,.25);
+    box-shadow:
+        0 0 15px rgba(255,100,100,.4);
+    transform: translateY(-2px);
+}
+#closeEntriesBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.2);
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: .3s ease;
+}
+#closeEntriesBtn:hover {
+    transform: scale(1.1);
+    background: rgba(255,120,120,.2);
+    box-shadow:
+        0 0 15px rgba(255,120,120,.4);
+
 }
