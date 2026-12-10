@@ -1,3 +1,9 @@
+const savedMood =
+sessionStorage.getItem("mood");
+
+if (savedMood) {
+    document.body.classList.add(savedMood);
+}
 const prompts = [
     "Write about if you were on the titanic.",
     "Write about if you were in your favorite video game.",

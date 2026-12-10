@@ -1,3 +1,9 @@
+const savedMood =
+sessionStorage.getItem("mood");
+
+if (savedMood) {
+    document.body.classList.add(savedMood);
+}
 const entryBox = document.getElementById("journalText");
 const promptBox = document.getElementById("promptText");
 const saveEntryBtn = document.getElementById("saveEntryBtn");
